@@ -1,10 +1,21 @@
-<!doctype html>
-  <html lang="zh-CN">
-  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ricklu4008 | 个人主页</title>
-  <style>body{margin:0;background:#f5f7fb;color:#182640;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:720px;margin:12vh auto;padding:48px;background:white;border:1px solid #e2e8f0;border-radius:20px;box-shadow:0 16px 50px #1826400d}p{line-height:1.7;color:#53627a}h1{font-size:clamp(2.2rem,6vw,4rem);margin:.5em 0}.eyebrow{color:#5276b7;letter-spacing:.12em;font-size:.85rem}a{display:inline-block;margin:20px 16px 0 0;color:#315da8;text-decoration:none;border-bottom:1px solid #8fa7d0;padding-bottom:4px}a:hover{color:#182640}@media(max-width:800px){main{margin:8vh 20px;padding:32px}}</style></head>
-<body><main>
-  <div class="eyebrow">PERSONAL HOME PAGE</div>
-  <h1>你好，我是 ricklu4008</h1>
-  <p>欢迎来到我的个人主页。</p>
-  <nav><a href="https://github.com/ricklu4008">GitHub 主页 ↗</a><a href="https://github.com/ricklu4008?tab=repositories">查看项目 ↗</a></nav>
-  </main></body></html>
+---
+layout: default
+---
+<style>
+.page-header{background:linear-gradient(125deg,#152a4b,#236a78 58%,#67b6a4);padding:5rem 1rem 4.5rem}
+.project-name{letter-spacing:-.04em}.project-tagline{opacity:.9}
+.main-content{max-width:64rem;color:#18324a}
+.intro{padding:1.5rem 0 2.5rem}.eyebrow{font-size:.75rem;letter-spacing:.18em;font-weight:700;color:#248476;text-transform:uppercase}
+.intro h2{font-size:2rem;letter-spacing:-.03em;color:#18324a;margin:.5rem 0}.intro p:not(.eyebrow){font-size:1.1rem;line-height:1.8;color:#52677a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{display:block;padding:1.6rem;border:1px solid #deebe8;border-radius:16px;background:#f6faf9;color:#18324a;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #18324a18;text-decoration:none}
+.card span{font-size:.7rem;letter-spacing:.14em;color:#248476;font-weight:700}.card h3{margin:.8rem 0;color:#18324a}.card p{color:#52677a;margin:0;line-height:1.6}
+.closing{margin:3rem 0 1rem;color:#6d8090;font-size:.88rem}
+</style>
+<section class="intro"><p class="eyebrow">Personal space · 01</p><h2>你好，我是 ricklu4008。</h2><p>欢迎来到我的个人主页。这里记录我的项目与想法。</p></section>
+<section><p class="eyebrow">Explore</p><h2>从这里开始</h2><div class="grid">
+<a class="card" href="https://github.com/ricklu4008"><span>01 / GITHUB</span><h3>GitHub 主页 ↗</h3><p>了解我在 GitHub 上的动态。</p></a>
+<a class="card" href="https://github.com/ricklu4008?tab=repositories"><span>02 / PROJECTS</span><h3>查看项目 ↗</h3><p>浏览我的公开仓库与项目。</p></a>
+</div></section>
+<p class="closing">持续更新中 · Thanks for stopping by</p>
